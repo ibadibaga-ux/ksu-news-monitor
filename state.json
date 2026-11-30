@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-11-29T16:25:47.887703+00:00",
-  "last_digest_kyiv_date": "2026-11-28",
+  "last_run_at": "2026-11-30T20:25:52.644105+00:00",
+  "last_digest_kyiv_date": "2026-11-30",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -156,6 +156,41 @@
       "url": "https://kspu.edu/news/25751-holodomor-1932-1933-rokiv-u-yevropeiskii-dyplomatii-u-khdu-vidbulasia-publichna",
       "published_at": "2026-11-28T14:56:47+00:00",
       "first_seen_at": "2026-11-28T16:19:01.146138+00:00"
+    },
+    "kspu:3995a7fec543": {
+      "source": "kspu",
+      "title": "У ХДУ відбудеться цикл гостьових лекцій історика Варшавського університету Томаша Блусевича",
+      "url": "https://kspu.edu/news/25763-u-khdu-vidbudetsia-tsykl-hostovykh-lektsii-istoryka-varshavskoho-universytetu",
+      "published_at": "2026-11-30T12:43:17+00:00",
+      "first_seen_at": "2026-11-30T20:25:52.644105+00:00"
+    },
+    "kspu:212cdeadc09a": {
+      "source": "kspu",
+      "title": "Ректор ХДУ та голова Івано-Франківської федерації легкої атлетики підписали меморандум про співпрацю",
+      "url": "https://kspu.edu/news/25760-rektor-khdu-ta-holova-ivano-frankivskoi-federatsii-lehkoi-atletyky-pidpysaly",
+      "published_at": "2026-11-30T12:11:06+00:00",
+      "first_seen_at": "2026-11-30T20:25:52.644105+00:00"
+    },
+    "kspu:0f1202b1a309": {
+      "source": "kspu",
+      "title": "Професора ХДУ відзначено Подякою НАЗЯВО з нагоди 500-го ювілейного тренінгу експертів",
+      "url": "https://kspu.edu/news/25758-profesora-khdu-vidznacheno-podiakoiu-naziavo-z-nahody-500-ho-yuvileinoho",
+      "published_at": "2026-11-30T09:28:31+00:00",
+      "first_seen_at": "2026-11-30T20:25:52.644105+00:00"
+    },
+    "kspu:f3f75296a9c0": {
+      "source": "kspu",
+      "title": "Проєкт, у розробці якого взяв участь ХДУ, отримав міжнародне визнання",
+      "url": "https://kspu.edu/news/25757-proiekt-u-rozrobtsi-yakoho-vziav-uchast-khdu-otrymav-mizhnarodne-vyznannia",
+      "published_at": "2026-11-30T09:18:10+00:00",
+      "first_seen_at": "2026-11-30T20:25:52.644105+00:00"
+    },
+    "kspu:3c05effa15ed": {
+      "source": "kspu",
+      "title": "Співробітникам ХДУ передали гуманітарну допомогу",
+      "url": "https://kspu.edu/news/25756-spivrobitnykam-khdu-peredaly-humanitarnu-dopomohu",
+      "published_at": "2026-11-30T09:02:51+00:00",
+      "first_seen_at": "2026-11-30T20:25:52.644105+00:00"
     }
   }
 }
