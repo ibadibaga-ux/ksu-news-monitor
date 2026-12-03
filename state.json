@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-02T04:48:52.946286+00:00",
-  "last_digest_kyiv_date": "2026-12-02",
+  "last_run_at": "2026-12-03T09:16:21.437326+00:00",
+  "last_digest_kyiv_date": "2026-12-03",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -226,6 +226,27 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOEo4V0tLU0FscGozT212V0hoS0tCdDFUSW9yaUx0dExkS2l0UlRlbFM3bExwU3lmcjdpb0hKdUlDQldZcTRYdEFZNHkwS0Rfb2Rkc2xEUWIxMVBveTFET0dLaE9Yb2hCTkd2Rm9HRXZJZllDS1g0bS1GYWdZckVyMHB3dVBvNG1oOF9UTDdhdXVmMWxYcVg1WVh2MGkyQlEtT0NzLUxsUWRDVjlXS3JOanR1OEdOSlZiUTFyNVFn?oc=5",
       "published_at": "2026-12-01T16:10:54+00:00",
       "first_seen_at": "2026-12-02T04:48:52.946286+00:00"
+    },
+    "kspu:d8265f3abf59": {
+      "source": "kspu",
+      "title": "Професор ХДУ долучився до міжнародної програми академічного обміну Університету Торонто",
+      "url": "https://kspu.edu/news/25796-profesor-khdu-doluchyvsia-do-mizhnarodnoi-prohramy-akademichnoho-obminu",
+      "published_at": "2026-12-02T20:37:12+00:00",
+      "first_seen_at": "2026-12-03T09:16:21.437326+00:00"
+    },
+    "kspu:8a54cdd41592": {
+      "source": "kspu",
+      "title": "На факультеті педагогіки, психології та соціальної роботи ХДУ підбили підсумки року та визначили пріоритети розвитку",
+      "url": "https://kspu.edu/news/25790-na-fakulteti-pedahohiky-psykholohii-ta-sotsialnoi-roboty-khdu-pidbyly-pidsumky",
+      "published_at": "2026-12-02T12:53:10+00:00",
+      "first_seen_at": "2026-12-03T09:16:21.437326+00:00"
+    },
+    "kspu:40144c4beb3c": {
+      "source": "kspu",
+      "title": "У ХДУ відбулася гостьова лекція Нерінґи Клумбіте про методологію дослідження російської окупації",
+      "url": "https://kspu.edu/news/25788-u-khdu-vidbulasia-hostova-lektsiia-neringy-klumbite-pro-metodolohiiu",
+      "published_at": "2026-12-02T11:10:06+00:00",
+      "first_seen_at": "2026-12-03T09:16:21.437326+00:00"
     }
   }
 }
