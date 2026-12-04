@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-03T09:16:21.437326+00:00",
-  "last_digest_kyiv_date": "2026-12-03",
+  "last_run_at": "2026-12-04T16:11:45.235769+00:00",
+  "last_digest_kyiv_date": "2026-12-04",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -247,6 +247,41 @@
       "url": "https://kspu.edu/news/25788-u-khdu-vidbulasia-hostova-lektsiia-neringy-klumbite-pro-metodolohiiu",
       "published_at": "2026-12-02T11:10:06+00:00",
       "first_seen_at": "2026-12-03T09:16:21.437326+00:00"
+    },
+    "kspu:6cf62b935b0c": {
+      "source": "kspu",
+      "title": "У ХДУ завершився цикл лекцій професора з Польщі: двоє студентів отримають можливість академічної мобільності",
+      "url": "https://kspu.edu/news/25806-u-khdu-zavershyvsia-tsykl-lektsii-profesora-z-polshchi-dvoie-studentiv-otrymaiut",
+      "published_at": "2026-12-04T14:43:24+00:00",
+      "first_seen_at": "2026-12-04T16:11:45.235769+00:00"
+    },
+    "kspu:7176256b7ade": {
+      "source": "kspu",
+      "title": "Портрет студентки ХДУ увійшов до мистецького проєкту про українок, які перебувають у полоні РФ",
+      "url": "https://kspu.edu/news/25805-portret-studentky-khdu-uviishov-do-mystetskoho-proiektu-pro-ukrainok-yaki",
+      "published_at": "2026-12-04T13:35:40+00:00",
+      "first_seen_at": "2026-12-04T16:11:45.235769+00:00"
+    },
+    "kspu:4356f866756e": {
+      "source": "kspu",
+      "title": "Викладач ХДУ долучився як фізичний терапевт до всеукраїнських змагань ветеранів і військових «ГАРТ-2026»",
+      "url": "https://kspu.edu/news/25802-vykladach-khdu-doluchyvsia-yak-fizychnyi-terapevt-do-vseukrainskykh-zmahan",
+      "published_at": "2026-12-03T16:14:32+00:00",
+      "first_seen_at": "2026-12-04T16:11:45.235769+00:00"
+    },
+    "kspu:c3d7aeeb9215": {
+      "source": "kspu",
+      "title": "У ХДУ створять Центр дуальної освіти в межах міжнародного проєкту Erasmus+ DUAL-UA",
+      "url": "https://kspu.edu/news/25801-u-khdu-stvoriat-tsentr-dualnoi-osvity-v-mezhakh-mizhnarodnoho-proiektu-erasmus",
+      "published_at": "2026-12-03T13:57:15+00:00",
+      "first_seen_at": "2026-12-04T16:11:45.235769+00:00"
+    },
+    "kspu:2c5650df93dc": {
+      "source": "kspu",
+      "title": "У ХДУ триває цикл гостьових лекцій історика Варшавського університету Томаша Блусевича",
+      "url": "https://kspu.edu/news/25797-u-khdu-tryvaie-tsykl-hostovykh-lektsii-istoryka-varshavskoho-universytetu",
+      "published_at": "2026-12-03T10:23:51+00:00",
+      "first_seen_at": "2026-12-04T16:11:45.235769+00:00"
     }
   }
 }
