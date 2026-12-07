@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-06T16:29:41.293903+00:00",
-  "last_digest_kyiv_date": "2026-12-04",
+  "last_run_at": "2026-12-07T20:55:03.859474+00:00",
+  "last_digest_kyiv_date": "2026-12-07",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -282,6 +282,41 @@
       "url": "https://kspu.edu/news/25797-u-khdu-tryvaie-tsykl-hostovykh-lektsii-istoryka-varshavskoho-universytetu",
       "published_at": "2026-12-03T10:23:51+00:00",
       "first_seen_at": "2026-12-04T16:11:45.235769+00:00"
+    },
+    "kspu:e5164c702127": {
+      "source": "kspu",
+      "title": "У ХДУ відбулася гостьова лекція професора Федерального університету Лавраса (Бразилія)",
+      "url": "https://kspu.edu/news/25812-u-khdu-vidbulasia-hostova-lektsiia-profesora-federalnoho-universytetu-lavrasa",
+      "published_at": "2026-12-07T14:27:20+00:00",
+      "first_seen_at": "2026-12-07T20:55:03.859474+00:00"
+    },
+    "kspu:2c7ad690ee1a": {
+      "source": "kspu",
+      "title": "ХДУ розширює коло партнерів на Прикарпатті",
+      "url": "https://kspu.edu/news/25811-khdu-rozshyriuie-kolo-partneriv-na-prykarpatti",
+      "published_at": "2026-12-07T13:47:56+00:00",
+      "first_seen_at": "2026-12-07T20:55:03.859474+00:00"
+    },
+    "kspu:c8e95edde7a2": {
+      "source": "kspu",
+      "title": "«Точка контенту»: студентські медіакоманди ХДУ та УКД обмінялися досвідом",
+      "url": "https://kspu.edu/news/25809-tochka-kontentu-studentski-mediakomandy-khdu-ta-ukd-obminialysia-dosvidom",
+      "published_at": "2026-12-07T10:48:11+00:00",
+      "first_seen_at": "2026-12-07T20:55:03.859474+00:00"
+    },
+    "kspu:5408a51fdc00": {
+      "source": "kspu",
+      "title": "Представники ХДУ долучилися до «Різдвяного вернісажу» в Івано-Франківську",
+      "url": "https://kspu.edu/news/25808-predstavnyky-khdu-doluchylysia-do-rizdvianoho-vernisazhu-v-ivano-frankivsku",
+      "published_at": "2026-12-07T10:14:15+00:00",
+      "first_seen_at": "2026-12-07T20:55:03.859474+00:00"
+    },
+    "kspu:ae1eae77df65": {
+      "source": "kspu",
+      "title": "Від історії Голодомору до сьогодення Херсонщини: студент ХДУ виступив із лекцією в УКУ",
+      "url": "https://kspu.edu/news/25807-vid-istorii-holodomoru-do-sohodennia-khersonshchyny-student-khdu-vystupyv-iz",
+      "published_at": "2026-12-07T08:10:01+00:00",
+      "first_seen_at": "2026-12-07T20:55:03.859474+00:00"
     }
   }
 }
