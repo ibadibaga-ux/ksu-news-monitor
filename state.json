@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-07T20:55:03.859474+00:00",
-  "last_digest_kyiv_date": "2026-12-07",
+  "last_run_at": "2026-12-08T19:39:18.694888+00:00",
+  "last_digest_kyiv_date": "2026-12-08",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -317,6 +317,20 @@
       "url": "https://kspu.edu/news/25807-vid-istorii-holodomoru-do-sohodennia-khersonshchyny-student-khdu-vystupyv-iz",
       "published_at": "2026-12-07T08:10:01+00:00",
       "first_seen_at": "2026-12-07T20:55:03.859474+00:00"
+    },
+    "kspu:a31e57a7f484": {
+      "source": "kspu",
+      "title": "Міжнародна наукова конференція у Гданську: нові архівні свідчення про масове знищення пацієнтів Херсонської психіатричної лікарні",
+      "url": "https://kspu.edu/news/25819-mizhnarodna-naukova-konferentsiia-u-hdansku-novi-arkhivni-svidchennia-pro-masove",
+      "published_at": "2026-12-08T13:08:01+00:00",
+      "first_seen_at": "2026-12-08T19:39:18.694888+00:00"
+    },
+    "kspu:c9a6fba32c61": {
+      "source": "kspu",
+      "title": "Викладачі ХДУ долучилися до оцінювання досліджень юних науковців Херсонщини",
+      "url": "https://kspu.edu/news/25818-vykladachi-khdu-doluchylysia-do-otsiniuvannia-doslidzhen-yunykh-naukovtsiv",
+      "published_at": "2026-12-08T12:33:08+00:00",
+      "first_seen_at": "2026-12-08T19:39:18.694888+00:00"
     }
   }
 }
