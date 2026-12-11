@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-09T22:38:53.190736+00:00",
-  "last_digest_kyiv_date": "2026-12-08",
+  "last_run_at": "2026-12-11T00:27:53.208393+00:00",
+  "last_digest_kyiv_date": "2026-12-11",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -331,6 +331,13 @@
       "url": "https://kspu.edu/news/25818-vykladachi-khdu-doluchylysia-do-otsiniuvannia-doslidzhen-yunykh-naukovtsiv",
       "published_at": "2026-12-08T12:33:08+00:00",
       "first_seen_at": "2026-12-08T19:39:18.694888+00:00"
+    },
+    "kspu:bd486ba5734e": {
+      "source": "kspu",
+      "title": "Студентство ХДУ — у просвітницьких ініціативах для школярів Херсона!",
+      "url": "https://kspu.edu/news/25827-studentstvo-khdu-u-prosvitnytskykh-initsiatyvakh-dlia-shkoliariv-khersona",
+      "published_at": "2026-12-10T13:39:33+00:00",
+      "first_seen_at": "2026-12-11T00:27:53.208393+00:00"
     }
   }
 }
