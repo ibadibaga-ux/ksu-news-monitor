@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-11T00:27:53.208393+00:00",
-  "last_digest_kyiv_date": "2026-12-11",
+  "last_run_at": "2026-12-12T00:41:37.324256+00:00",
+  "last_digest_kyiv_date": "2026-12-12",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -338,6 +338,34 @@
       "url": "https://kspu.edu/news/25827-studentstvo-khdu-u-prosvitnytskykh-initsiatyvakh-dlia-shkoliariv-khersona",
       "published_at": "2026-12-10T13:39:33+00:00",
       "first_seen_at": "2026-12-11T00:27:53.208393+00:00"
+    },
+    "kspu:559f7098e13a": {
+      "source": "kspu",
+      "title": "Оголошено щорічний обласний конкурс «Кращий молодий науковець Херсонщини»",
+      "url": "https://kspu.edu/news/25845-oholosheno-shchorichnyi-oblasnyi-konkurs-krashchyi-molodyi-naukovets",
+      "published_at": "2026-12-11T17:25:28+00:00",
+      "first_seen_at": "2026-12-12T00:41:37.324256+00:00"
+    },
+    "kspu:3a49838b2da6": {
+      "source": "kspu",
+      "title": "Герої поруч: здобувач ХДУ та ветеран Михайло Андрушко зустрівся зі школярами",
+      "url": "https://kspu.edu/news/25844-heroi-poruch-zdobuvach-khdu-ta-veteran-mykhailo-andrushko-zustrivsia-zi",
+      "published_at": "2026-12-11T15:12:34+00:00",
+      "first_seen_at": "2026-12-12T00:41:37.324256+00:00"
+    },
+    "kspu:65b3ce36812f": {
+      "source": "kspu",
+      "title": "Здобувачки ХДУ — серед призерів ІІ Всеукраїнського конкурсу наукових робіт «Освіта для сталого розвитку»",
+      "url": "https://kspu.edu/news/25839-zdobuvachky-khdu-sered-pryzeriv-ii-vseukrainskoho-konkursu-naukovykh-robit",
+      "published_at": "2026-12-11T12:23:25+00:00",
+      "first_seen_at": "2026-12-12T00:41:37.324256+00:00"
+    },
+    "kspu:c4b969463149": {
+      "source": "kspu",
+      "title": "Студенти ХДУ долучилися до заходу з захисту прав людини в Івано-Франківську",
+      "url": "https://kspu.edu/news/25835-studenty-khdu-doluchylysia-do-zakhodu-z-zakhystu-prav-liudyny-v-ivano-frankivsku",
+      "published_at": "2026-12-11T09:37:57+00:00",
+      "first_seen_at": "2026-12-12T00:41:37.324256+00:00"
     }
   }
 }
