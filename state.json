@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-13T22:59:05.532170+00:00",
-  "last_digest_kyiv_date": "2026-12-12",
+  "last_run_at": "2026-12-15T03:55:36.379987+00:00",
+  "last_digest_kyiv_date": "2026-12-15",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -366,6 +366,13 @@
       "url": "https://kspu.edu/news/25835-studenty-khdu-doluchylysia-do-zakhodu-z-zakhystu-prav-liudyny-v-ivano-frankivsku",
       "published_at": "2026-12-11T09:37:57+00:00",
       "first_seen_at": "2026-12-12T00:41:37.324256+00:00"
+    },
+    "kspu:5ce69ceb592e": {
+      "source": "kspu",
+      "title": "Українські та американські університети: професорка ХДУ поділилася досвідом Florida State University",
+      "url": "https://kspu.edu/news/25851-ukrainski-ta-amerykanski-universytety-profesorka-khdu-podilylasia-dosvidom",
+      "published_at": "2026-12-14T13:06:10+00:00",
+      "first_seen_at": "2026-12-15T03:55:36.379987+00:00"
     }
   }
 }
