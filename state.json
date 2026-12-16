@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-15T03:55:36.379987+00:00",
-  "last_digest_kyiv_date": "2026-12-15",
+  "last_run_at": "2026-12-16T03:02:07.948121+00:00",
+  "last_digest_kyiv_date": "2026-12-16",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -373,6 +373,27 @@
       "url": "https://kspu.edu/news/25851-ukrainski-ta-amerykanski-universytety-profesorka-khdu-podilylasia-dosvidom",
       "published_at": "2026-12-14T13:06:10+00:00",
       "first_seen_at": "2026-12-15T03:55:36.379987+00:00"
+    },
+    "kspu:a125e9e1f150": {
+      "source": "kspu",
+      "title": "Юлія Юріна представила звіт про роботу факультету філології, журналістики та мистецтв ХДУ за 2026 рік",
+      "url": "https://kspu.edu/news/25860-yuliia-yurina-predstavyla-zvit-pro-robotu-fakultetu-filolohii-zhurnalistyky-ta",
+      "published_at": "2026-12-15T16:50:47+00:00",
+      "first_seen_at": "2026-12-16T03:02:07.948121+00:00"
+    },
+    "kspu:c9b0fab09806": {
+      "source": "kspu",
+      "title": "Перший в Україні: як професор ХДУ поєднав дослідження зірок із навчанням астрономії",
+      "url": "https://kspu.edu/news/25859-pershyi-v-ukraini-yak-profesor-khdu-poiednav-doslidzhennia-zirok-iz-navchanniam",
+      "published_at": "2026-12-15T15:43:19+00:00",
+      "first_seen_at": "2026-12-16T03:02:07.948121+00:00"
+    },
+    "kspu:46df5fdd2f13": {
+      "source": "kspu",
+      "title": "ХДУ та Українська спілка молодих географів уклали меморандум про співпрацю",
+      "url": "https://kspu.edu/news/25858-khdu-ta-ukrainska-spilka-molodykh-heohrafiv-uklaly-memorandum-pro-spivpratsiu",
+      "published_at": "2026-12-15T10:43:27+00:00",
+      "first_seen_at": "2026-12-16T03:02:07.948121+00:00"
     }
   }
 }
