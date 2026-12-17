@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-16T03:02:07.948121+00:00",
-  "last_digest_kyiv_date": "2026-12-16",
+  "last_run_at": "2026-12-17T14:30:24.968989+00:00",
+  "last_digest_kyiv_date": "2026-12-17",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -394,6 +394,55 @@
       "url": "https://kspu.edu/news/25858-khdu-ta-ukrainska-spilka-molodykh-heohrafiv-uklaly-memorandum-pro-spivpratsiu",
       "published_at": "2026-12-15T10:43:27+00:00",
       "first_seen_at": "2026-12-16T03:02:07.948121+00:00"
+    },
+    "kspu:618d630fb898": {
+      "source": "kspu",
+      "title": "Професорка ХДУ увійшла до експертної ради програми грантів Президента України на 2027 рік",
+      "url": "https://kspu.edu/news/25964-profesorka-khdu-uviishla-do-ekspertnoi-rady-prohramy-hrantiv-prezydenta-ukrainy",
+      "published_at": "2026-12-17T14:11:30+00:00",
+      "first_seen_at": "2026-12-17T14:30:24.968989+00:00"
+    },
+    "kspu:04960d73ccd6": {
+      "source": "kspu",
+      "title": "У ХДУ дослідили ідіостиль незламного херсонського поета Михайла Олійника",
+      "url": "https://kspu.edu/news/25956-u-khdu-doslidyly-idiostyl-nezlamnoho-khersonskoho-poeta-mykhaila-oliinyka",
+      "published_at": "2026-12-16T20:26:40+00:00",
+      "first_seen_at": "2026-12-17T14:30:24.968989+00:00"
+    },
+    "kspu:b14174e4a0f9": {
+      "source": "kspu",
+      "title": "Представники ХДУ відвідали прем’єру фільму про астрономічну обсерваторію Карпатсьного університету на горі Піп Іван",
+      "url": "https://kspu.edu/news/25955-predstavnyky-khdu-vidvidaly-premieru-filmu-pro-astronomichnu-observatoriiu",
+      "published_at": "2026-12-16T20:16:48+00:00",
+      "first_seen_at": "2026-12-17T14:30:24.968989+00:00"
+    },
+    "kspu:c15fd619d9a3": {
+      "source": "kspu",
+      "title": "Близько 300 майбутніх вступників відвідали OPEN DAY у ХДУ",
+      "url": "https://kspu.edu/news/25954-blyzko-300-maibutnikh-vstupnykiv-vidvidaly-open-day-u-khdu",
+      "published_at": "2026-12-16T16:09:28+00:00",
+      "first_seen_at": "2026-12-17T14:30:24.968989+00:00"
+    },
+    "kspu:e531205d8612": {
+      "source": "kspu",
+      "title": "У ХДУ стартує виборча кампанія студентського омбудсмана",
+      "url": "https://kspu.edu/news/25952-u-khdu-startuie-vyborcha-kampaniia-studentskoho-ombudsmana",
+      "published_at": "2026-12-16T09:09:07+00:00",
+      "first_seen_at": "2026-12-17T14:30:24.968989+00:00"
+    },
+    "kspu:68940978099c": {
+      "source": "kspu",
+      "title": "Студентство ХДУ долучається до формування університетських політик та захисту прав здобувачів освіти",
+      "url": "https://kspu.edu/news/25951-studentstvo-khdu-doluchaietsia-do-formuvannia-universytetskykh-polityk-ta",
+      "published_at": "2026-12-16T08:52:01+00:00",
+      "first_seen_at": "2026-12-17T14:30:24.968989+00:00"
+    },
+    "kspu:431b03f333ef": {
+      "source": "kspu",
+      "title": "Обрала працювати в лікарні у Херсоні: випускниця ХДУ отримала 200 тисяч гривень державної допомоги",
+      "url": "https://kspu.edu/news/25861-obrala-pratsiuvaty-v-likarni-u-khersoni-vypusknytsia-khdu-otrymala-200-tysiach",
+      "published_at": "2026-12-16T07:00:00+00:00",
+      "first_seen_at": "2026-12-17T14:30:24.968989+00:00"
     }
   }
 }
