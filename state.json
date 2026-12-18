@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-17T14:30:24.968989+00:00",
-  "last_digest_kyiv_date": "2026-12-17",
+  "last_run_at": "2026-12-18T14:10:46.334302+00:00",
+  "last_digest_kyiv_date": "2026-12-18",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -443,6 +443,41 @@
       "url": "https://kspu.edu/news/25861-obrala-pratsiuvaty-v-likarni-u-khersoni-vypusknytsia-khdu-otrymala-200-tysiach",
       "published_at": "2026-12-16T07:00:00+00:00",
       "first_seen_at": "2026-12-17T14:30:24.968989+00:00"
+    },
+    "kspu:74d6af8dcf69": {
+      "source": "kspu",
+      "title": "Студент ХДУ вперше отримає премію Івано-Франківської міської ради за високі результати вступу",
+      "url": "https://kspu.edu/news/25970-student-khdu-vpershe-otrymaie-premiiu-ivano-frankivskoi-miskoi-rady-za-vysoki",
+      "published_at": "2026-12-18T13:25:11+00:00",
+      "first_seen_at": "2026-12-18T14:10:46.334302+00:00"
+    },
+    "kspu:4b7de32474d6": {
+      "source": "kspu",
+      "title": "Перший проректор представив ХДУ на українсько-австрійській науковій зустрічі у Відні",
+      "url": "https://kspu.edu/news/25969-pershyi-prorektor-predstavyv-khdu-na-ukrainsko-avstriiskii-naukovii-zustrichi-u",
+      "published_at": "2026-12-18T11:51:15+00:00",
+      "first_seen_at": "2026-12-18T14:10:46.334302+00:00"
+    },
+    "kspu:993c8df6fb67": {
+      "source": "kspu",
+      "title": "Інституційні видання ХДУ поповнили фонд бібліотеки Українського католицького університету",
+      "url": "https://kspu.edu/news/25968-instytutsiini-vydannia-khdu-popovnyly-fond-biblioteky-ukrainskoho-katolytskoho",
+      "published_at": "2026-12-18T10:23:24+00:00",
+      "first_seen_at": "2026-12-18T14:10:46.334302+00:00"
+    },
+    "kspu:cf9dd1d2aa93": {
+      "source": "kspu",
+      "title": "Випускниця ХДУ перемогла у міжнародному конкурсі «Teacher’s World Prize»",
+      "url": "https://kspu.edu/news/25965-vypusknytsia-khdu-peremohla-u-mizhnarodnomu-konkursi-teachers-world-prize",
+      "published_at": "2026-12-17T20:30:57+00:00",
+      "first_seen_at": "2026-12-18T14:10:46.334302+00:00"
+    },
+    "gnews:cedfad09e9fbbd48": {
+      "source": "google_news",
+      "title": "Kherson State University student to receive Ivano-Frankivsk City Council award for national test results",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTlsT29YbXJnbDFBTVB0eHlBUWdiWkxnb0NTOG9NOUxRXzZzVnA3eTV3anU3ZUt6a1U2a3pXS01BWHhWMEZfSFBNeFQ1cFVaMnBrYnNURTlqdzFybVZjTGZubzNMMWxkeTFBMGR4YnZGa2tsUUprdjNQa1gwUXRoTDRBTk5kZFhuM2RlbFE1bEVPN1FtREZ4X2FWWkN5aUFhVzNScWgybjV5WEdaNEFFT1lpbkIwT09j?oc=5",
+      "published_at": "2026-12-18T11:11:45+00:00",
+      "first_seen_at": "2026-12-18T14:10:46.334302+00:00"
     }
   }
 }
