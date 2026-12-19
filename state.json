@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-18T14:10:46.334302+00:00",
-  "last_digest_kyiv_date": "2026-12-18",
+  "last_run_at": "2026-12-19T13:27:13.057285+00:00",
+  "last_digest_kyiv_date": "2026-12-19",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -478,6 +478,34 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTlsT29YbXJnbDFBTVB0eHlBUWdiWkxnb0NTOG9NOUxRXzZzVnA3eTV3anU3ZUt6a1U2a3pXS01BWHhWMEZfSFBNeFQ1cFVaMnBrYnNURTlqdzFybVZjTGZubzNMMWxkeTFBMGR4YnZGa2tsUUprdjNQa1gwUXRoTDRBTk5kZFhuM2RlbFE1bEVPN1FtREZ4X2FWWkN5aUFhVzNScWgybjV5WEdaNEFFT1lpbkIwT09j?oc=5",
       "published_at": "2026-12-18T11:11:45+00:00",
       "first_seen_at": "2026-12-18T14:10:46.334302+00:00"
+    },
+    "kspu:4c71526da482": {
+      "source": "kspu",
+      "title": "Студентка ХДУ отримала подяку від Херсонської міської військової адміністрації",
+      "url": "https://kspu.edu/news/25974-studentka-khdu-otrymala-podiaku-vid-khersonskoi-miskoi-viiskovoi-administratsii",
+      "published_at": "2026-12-18T14:50:22+00:00",
+      "first_seen_at": "2026-12-19T13:27:13.057285+00:00"
+    },
+    "kspu:ff6ab09a2160": {
+      "source": "kspu",
+      "title": "Різдвяне диво для дітей у Херсоні: спільнота ХДУ зібрала 15 тисяч гривень на Санта-бокси",
+      "url": "https://kspu.edu/news/25973-rizdviane-dyvo-dlia-ditei-u-khersoni-spilnota-khdu-zibrala-15-tysiach-hryven-na",
+      "published_at": "2026-12-18T14:32:21+00:00",
+      "first_seen_at": "2026-12-19T13:27:13.057285+00:00"
+    },
+    "kspu:72da58eba8ac": {
+      "source": "kspu",
+      "title": "Магістрант ХДУ долучився до Всеукраїнського молодіжного форуму «Архітектори держави»",
+      "url": "https://kspu.edu/news/25972-mahistrant-khdu-doluchyvsia-do-vseukrainskoho-molodizhnoho-forumu-arkhitektory",
+      "published_at": "2026-12-18T14:24:22+00:00",
+      "first_seen_at": "2026-12-19T13:27:13.057285+00:00"
+    },
+    "kspu:d18c1df46cee": {
+      "source": "kspu",
+      "title": "Ректор ХДУ прозвітував перед колективом",
+      "url": "https://kspu.edu/news/25971-rektor-khdu-prozvituvav-pered-kolektyvom",
+      "published_at": "2026-12-18T14:23:36+00:00",
+      "first_seen_at": "2026-12-19T13:27:13.057285+00:00"
     }
   }
 }
