@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-19T13:27:13.057285+00:00",
-  "last_digest_kyiv_date": "2026-12-19",
+  "last_run_at": "2026-12-20T13:36:55.512056+00:00",
+  "last_digest_kyiv_date": "2026-12-20",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -506,6 +506,13 @@
       "url": "https://kspu.edu/news/25971-rektor-khdu-prozvituvav-pered-kolektyvom",
       "published_at": "2026-12-18T14:23:36+00:00",
       "first_seen_at": "2026-12-19T13:27:13.057285+00:00"
+    },
+    "gnews:d70b2b78e2707d59": {
+      "source": "google_news",
+      "title": "Kherson State University student to receive Ivano-Frankivsk city council award for top national test scores",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3I4aFpWMVh5dlB4ZC03OG1zVlpIQmc5ajNiMlZ3ZjIza2NrU0xodXljZGFTUkZUMEdxSVR1ZW8zR0hhVWtyTFNYZEwzUlBmWk1WQUhqbkdtMmI4Y1JURnJoY1c1YTdhRkFhdzJWeVVjbUYwVHZaQ3hNUndjc1FOWEdBVFRBRUE5VFJObU5JZGRKdF95VkFLNUJYRm9URWYtZzJ2RC1YVHZqVlB4aExKbDRRTjZqMTAzVG1reUJzWGxrUQ?oc=5",
+      "published_at": "2026-12-19T07:00:30+00:00",
+      "first_seen_at": "2026-12-20T13:36:55.512056+00:00"
     }
   }
 }
