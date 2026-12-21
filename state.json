@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-20T13:36:55.512056+00:00",
-  "last_digest_kyiv_date": "2026-12-20",
+  "last_run_at": "2026-12-21T17:00:10.437255+00:00",
+  "last_digest_kyiv_date": "2026-12-21",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -513,6 +513,48 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3I4aFpWMVh5dlB4ZC03OG1zVlpIQmc5ajNiMlZ3ZjIza2NrU0xodXljZGFTUkZUMEdxSVR1ZW8zR0hhVWtyTFNYZEwzUlBmWk1WQUhqbkdtMmI4Y1JURnJoY1c1YTdhRkFhdzJWeVVjbUYwVHZaQ3hNUndjc1FOWEdBVFRBRUE5VFJObU5JZGRKdF95VkFLNUJYRm9URWYtZzJ2RC1YVHZqVlB4aExKbDRRTjZqMTAzVG1reUJzWGxrUQ?oc=5",
       "published_at": "2026-12-19T07:00:30+00:00",
       "first_seen_at": "2026-12-20T13:36:55.512056+00:00"
+    },
+    "kspu:bc2740415343": {
+      "source": "kspu",
+      "title": "Міжнародний проєкт за участю ХДУ рекомендовано до фінансування в межах програми \"Горизонт Європа\"",
+      "url": "https://kspu.edu/news/25996-mizhnarodnyi-proiekt-za-uchastiu-khdu-rekomendovano-do-finansuvannia-v-mezhakh",
+      "published_at": "2026-12-21T15:04:14+00:00",
+      "first_seen_at": "2026-12-21T17:00:10.437255+00:00"
+    },
+    "kspu:4eee987f019b": {
+      "source": "kspu",
+      "title": "Аспірантки ХДУ взяли участь у міжнародному семінарі Варшавського університету в Польщі",
+      "url": "https://kspu.edu/news/25995-aspirantky-khdu-vzialy-uchast-u-mizhnarodnomu-seminari-varshavskoho-universytetu",
+      "published_at": "2026-12-21T14:01:23+00:00",
+      "first_seen_at": "2026-12-21T17:00:10.437255+00:00"
+    },
+    "kspu:271896bca158": {
+      "source": "kspu",
+      "title": "Поєднує військову службу, навчання та творчість: інтерв’ю з випускником ХДУ Миколою Балабаном",
+      "url": "https://kspu.edu/news/25994-poiednuie-viiskovu-sluzhbu-navchannia-ta-tvorchist-interviu-z-vypusknykom-khdu",
+      "published_at": "2026-12-21T13:53:34+00:00",
+      "first_seen_at": "2026-12-21T17:00:10.437255+00:00"
+    },
+    "kspu:ae94afe24e71": {
+      "source": "kspu",
+      "title": "ХДУ підписав угоду про співпрацю з Центром українських дослідників в Австрії",
+      "url": "https://kspu.edu/news/25992-khdu-pidpysav-uhodu-pro-spivpratsiu-z-tsentrom-ukrainskykh-doslidnykiv-v-avstrii",
+      "published_at": "2026-12-21T10:16:12+00:00",
+      "first_seen_at": "2026-12-21T17:00:10.437255+00:00"
+    },
+    "kspu:cae88c38880c": {
+      "source": "kspu",
+      "title": "Розвиток гіперлокальних медіа в Україні: представниці ХДУ долучилися до круглого столу",
+      "url": "https://kspu.edu/news/25991-rozvytok-hiperlokalnykh-media-v-ukraini-predstavnytsi-khdu-doluchylysia-do",
+      "published_at": "2026-12-21T09:56:49+00:00",
+      "first_seen_at": "2026-12-21T17:00:10.437255+00:00"
+    },
+    "kspu:8693e5f13917": {
+      "source": "kspu",
+      "title": "Представники ХДУ долучилися до проведення Всеукраїнського фестивалю мистецтв «Різдвяне сузір’я»",
+      "url": "https://kspu.edu/news/25987-predstavnyky-khdu-doluchylysia-do-provedennia-vseukrainskoho-festyvaliu",
+      "published_at": "2026-12-21T09:18:20+00:00",
+      "first_seen_at": "2026-12-21T17:00:10.437255+00:00"
     }
   }
 }
