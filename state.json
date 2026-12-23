@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-22T15:10:32.511806+00:00",
-  "last_digest_kyiv_date": "2026-12-21",
+  "last_run_at": "2026-12-23T15:00:38.063373+00:00",
+  "last_digest_kyiv_date": "2026-12-23",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -555,6 +555,55 @@
       "url": "https://kspu.edu/news/25987-predstavnyky-khdu-doluchylysia-do-provedennia-vseukrainskoho-festyvaliu",
       "published_at": "2026-12-21T09:18:20+00:00",
       "first_seen_at": "2026-12-21T17:00:10.437255+00:00"
+    },
+    "kspu:fadf76eb45cd": {
+      "source": "kspu",
+      "title": "Як цифрові технології допомагають студентам ХДУ здобувати освіту в умовах війни",
+      "url": "https://kspu.edu/news/26027-yak-tsyfrovi-tekhnolohii-dopomahaiut-studentam-khdu-zdobuvaty-osvitu-v-umovakh",
+      "published_at": "2026-12-23T14:03:16+00:00",
+      "first_seen_at": "2026-12-23T15:00:38.063373+00:00"
+    },
+    "kspu:adcadf22c5f1": {
+      "source": "kspu",
+      "title": "Університет там, де ти є: у ХДУ створені умови для здобуття освіти військовослужбовцями",
+      "url": "https://kspu.edu/news/26024-universytet-tam-de-ty-ye-u-khdu-stvoreni-umovy-dlia-zdobuttia-osvity",
+      "published_at": "2026-12-23T10:49:43+00:00",
+      "first_seen_at": "2026-12-23T15:00:38.063373+00:00"
+    },
+    "kspu:32935e344063": {
+      "source": "kspu",
+      "title": "Готуйтеся до НМТ у ХДУ!",
+      "url": "https://kspu.edu/news/26023-hotuitesia-do-nmt-u-khdu",
+      "published_at": "2026-12-23T10:41:35+00:00",
+      "first_seen_at": "2026-12-23T15:00:38.063373+00:00"
+    },
+    "kspu:fcc8686b0199": {
+      "source": "kspu",
+      "title": "У ХДУ відбувся різдвяний концерт вихованців Херсонської музичної школи",
+      "url": "https://kspu.edu/news/26022-u-khdu-vidbuvsia-rizdvianyi-kontsert-vykhovantsiv-khersonskoi-muzychnoi-shkoly",
+      "published_at": "2026-12-23T10:12:55+00:00",
+      "first_seen_at": "2026-12-23T15:00:38.063373+00:00"
+    },
+    "kspu:c2745bbc1cdd": {
+      "source": "kspu",
+      "title": "Представники спільноти ХДУ — серед номінантів обласного проєкту \"Сила Херсонщини\": триває голосування",
+      "url": "https://kspu.edu/news/26021-predstavnyky-spilnoty-khdu-sered-nominantiv-oblasnoho-proiektu-syla",
+      "published_at": "2026-12-23T09:53:32+00:00",
+      "first_seen_at": "2026-12-23T15:00:38.063373+00:00"
+    },
+    "kspu:a9b54329beb0": {
+      "source": "kspu",
+      "title": "Тетяна Гончаренко представила річний звіт факультету цифрових технологій, природничих наук та математики ХДУ",
+      "url": "https://kspu.edu/news/26008-tetiana-honcharenko-predstavyla-richnyi-zvit-fakultetu-tsyfrovykh-tekhnolohii",
+      "published_at": "2026-12-22T15:31:08+00:00",
+      "first_seen_at": "2026-12-23T15:00:38.063373+00:00"
+    },
+    "gnews:05f473f2f7a1b65f": {
+      "source": "google_news",
+      "title": "Vitalii Kostrytskyi, associate professor at Kherson State University, has died",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYlowdlpKQkpoZFJKZk1YSl9XRWItOWlvVExyWmw0ZmZGNHlXb1ctMXJnZEJqdzBuZGlQMGJJdUJwdDQzZkFWTDNWOEF3aDFncDhSVGZtLWtBVHFzSjU3YlNjeHBPbzUzX1dqVTE1QXN1Q0haR1phYXVIbkZWdWx2ZTVONnlXSUkxZEVLdUswbjBCak90Xy1rMWFjZ09qOUc2MFNFNg?oc=5",
+      "published_at": "2026-12-22T10:36:59+00:00",
+      "first_seen_at": "2026-12-23T15:00:38.063373+00:00"
     }
   }
 }
