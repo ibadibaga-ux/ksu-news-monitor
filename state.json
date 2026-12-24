@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-23T15:00:38.063373+00:00",
-  "last_digest_kyiv_date": "2026-12-23",
+  "last_run_at": "2026-12-24T14:58:50.614005+00:00",
+  "last_digest_kyiv_date": "2026-12-24",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -604,6 +604,13 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYlowdlpKQkpoZFJKZk1YSl9XRWItOWlvVExyWmw0ZmZGNHlXb1ctMXJnZEJqdzBuZGlQMGJJdUJwdDQzZkFWTDNWOEF3aDFncDhSVGZtLWtBVHFzSjU3YlNjeHBPbzUzX1dqVTE1QXN1Q0haR1phYXVIbkZWdWx2ZTVONnlXSUkxZEVLdUswbjBCak90Xy1rMWFjZ09qOUc2MFNFNg?oc=5",
       "published_at": "2026-12-22T10:36:59+00:00",
       "first_seen_at": "2026-12-23T15:00:38.063373+00:00"
+    },
+    "kspu:51de3a9975de": {
+      "source": "kspu",
+      "title": "Досвід ХДУ представили на конференції щодо впливу проєктів Erasmus+ на розвиток вищої освіти України",
+      "url": "https://kspu.edu/news/26035-dosvid-khdu-predstavyly-na-konferentsii-shchodo-vplyvu-proiektiv-erasmus-na",
+      "published_at": "2026-12-24T11:38:37+00:00",
+      "first_seen_at": "2026-12-24T14:58:50.614005+00:00"
     }
   }
 }
