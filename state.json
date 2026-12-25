@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-24T14:58:50.614005+00:00",
-  "last_digest_kyiv_date": "2026-12-24",
+  "last_run_at": "2026-12-25T14:58:07.480860+00:00",
+  "last_digest_kyiv_date": "2026-12-25",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -611,6 +611,13 @@
       "url": "https://kspu.edu/news/26035-dosvid-khdu-predstavyly-na-konferentsii-shchodo-vplyvu-proiektiv-erasmus-na",
       "published_at": "2026-12-24T11:38:37+00:00",
       "first_seen_at": "2026-12-24T14:58:50.614005+00:00"
+    },
+    "kspu:20ad1abbf41e": {
+      "source": "kspu",
+      "title": "Студент ХДУ вирушить на навчання до Франції за програмою Erasmus+",
+      "url": "https://kspu.edu/news/26038-student-khdu-vyrushyt-na-navchannia-do-frantsii-za-prohramoiu-erasmus",
+      "published_at": "2026-12-24T15:35:38+00:00",
+      "first_seen_at": "2026-12-25T14:58:07.480860+00:00"
     }
   }
 }
