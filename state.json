@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-27T14:43:16.439280+00:00",
-  "last_digest_kyiv_date": "2026-12-25",
+  "last_run_at": "2026-12-28T17:59:44.733008+00:00",
+  "last_digest_kyiv_date": "2026-12-28",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -618,6 +618,20 @@
       "url": "https://kspu.edu/news/26038-student-khdu-vyrushyt-na-navchannia-do-frantsii-za-prohramoiu-erasmus",
       "published_at": "2026-12-24T15:35:38+00:00",
       "first_seen_at": "2026-12-25T14:58:07.480860+00:00"
+    },
+    "kspu:26281d5a92a7": {
+      "source": "kspu",
+      "title": "Проректорка ХДУ отримала стипендію Програми підтримки переміщених викладачів України",
+      "url": "https://kspu.edu/news/26042-prorektorka-khdu-otrymala-stypendiiu-prohramy-pidtrymky-peremishchenykh",
+      "published_at": "2026-12-28T08:32:26+00:00",
+      "first_seen_at": "2026-12-28T17:59:44.733008+00:00"
+    },
+    "kspu:d60d578a4cb4": {
+      "source": "kspu",
+      "title": "Факультет медицини, здоров’я та спорту ХДУ підбив підсумки 2026 року та затвердив стратегію розвитку",
+      "url": "https://kspu.edu/news/26041-fakultet-medytsyny-zdorovia-ta-sportu-khdu-pidbyv-pidsumky-2026-roku-ta",
+      "published_at": "2026-12-28T08:27:38+00:00",
+      "first_seen_at": "2026-12-28T17:59:44.733008+00:00"
     }
   }
 }
