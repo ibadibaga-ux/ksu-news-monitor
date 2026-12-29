@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-28T17:59:44.733008+00:00",
-  "last_digest_kyiv_date": "2026-12-28",
+  "last_run_at": "2026-12-29T15:53:27.288349+00:00",
+  "last_digest_kyiv_date": "2026-12-29",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -632,6 +632,20 @@
       "url": "https://kspu.edu/news/26041-fakultet-medytsyny-zdorovia-ta-sportu-khdu-pidbyv-pidsumky-2026-roku-ta",
       "published_at": "2026-12-28T08:27:38+00:00",
       "first_seen_at": "2026-12-28T17:59:44.733008+00:00"
+    },
+    "kspu:39120d187651": {
+      "source": "kspu",
+      "title": "Здобувачі освіти ХДУ отримали сертифікати за результатами курсу лекцій професора Варшавського університету",
+      "url": "https://kspu.edu/news/26052-zdobuvachi-osvity-khdu-otrymaly-sertyfikaty-za-rezultatamy-kursu-lektsii",
+      "published_at": "2026-12-29T12:36:20+00:00",
+      "first_seen_at": "2026-12-29T15:53:27.288349+00:00"
+    },
+    "kspu:ddcf127f4e82": {
+      "source": "kspu",
+      "title": "ХДУ вдруге отримав відзнаку \"Срібний освітній партнер Kharkiv IT Cluster\"",
+      "url": "https://kspu.edu/news/26046-khdu-vdruhe-otrymav-vidznaku-sribnyi-osvitnii-partner-kharkiv-it-cluster",
+      "published_at": "2026-12-29T06:52:11+00:00",
+      "first_seen_at": "2026-12-29T15:53:27.288349+00:00"
     }
   }
 }
