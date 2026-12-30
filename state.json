@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-29T15:53:27.288349+00:00",
-  "last_digest_kyiv_date": "2026-12-29",
+  "last_run_at": "2026-12-30T15:23:10.224601+00:00",
+  "last_digest_kyiv_date": "2026-12-30",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -646,6 +646,34 @@
       "url": "https://kspu.edu/news/26046-khdu-vdruhe-otrymav-vidznaku-sribnyi-osvitnii-partner-kharkiv-it-cluster",
       "published_at": "2026-12-29T06:52:11+00:00",
       "first_seen_at": "2026-12-29T15:53:27.288349+00:00"
+    },
+    "kspu:69fe56721034": {
+      "source": "kspu",
+      "title": "У ХДУ затвердили Антикорупційну програму на 2026–2028 роки",
+      "url": "https://kspu.edu/news/26058-u-khdu-zatverdyly-antykoruptsiinu-prohramu-na-2026-2028-roky",
+      "published_at": "2026-12-30T13:16:38+00:00",
+      "first_seen_at": "2026-12-30T15:23:10.224601+00:00"
+    },
+    "kspu:59452fca1aec": {
+      "source": "kspu",
+      "title": "Представницю ХДУ переобрали головою Херсонського обласного відділення Олімпійської академії України",
+      "url": "https://kspu.edu/news/26057-predstavnytsiu-khdu-pereobraly-holovoiu-khersonskoho-oblasnoho-viddilennia",
+      "published_at": "2026-12-30T09:12:49+00:00",
+      "first_seen_at": "2026-12-30T15:23:10.224601+00:00"
+    },
+    "kspu:86a4957bd5d2": {
+      "source": "kspu",
+      "title": "Науковець ХДУ представив дослідження відбудови 18 громад Миколаївщини на молодіжному форумі",
+      "url": "https://kspu.edu/news/26056-naukovets-khdu-predstavyv-doslidzhennia-vidbudovy-18-hromad-mykolaivshchyny-na",
+      "published_at": "2026-12-30T09:09:26+00:00",
+      "first_seen_at": "2026-12-30T15:23:10.224601+00:00"
+    },
+    "kspu:6ac7e4716734": {
+      "source": "kspu",
+      "title": "Академічна доброчесність як основа стійкості та розвитку університетської освіти: співпраця ХДУ зі StrikePlagiarism",
+      "url": "https://kspu.edu/news/26054-akademichna-dobrochesnist-yak-osnova-stiikosti-ta-rozvytku-universytetskoi",
+      "published_at": "2026-12-29T16:14:39+00:00",
+      "first_seen_at": "2026-12-30T15:23:10.224601+00:00"
     }
   }
 }
