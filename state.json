@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-30T15:23:10.224601+00:00",
-  "last_digest_kyiv_date": "2026-12-30",
+  "last_run_at": "2026-12-31T15:33:32.565761+00:00",
+  "last_digest_kyiv_date": "2026-12-31",
   "seen": {
     "kspu:25721": {
       "source": "kspu",
@@ -674,6 +674,20 @@
       "url": "https://kspu.edu/news/26054-akademichna-dobrochesnist-yak-osnova-stiikosti-ta-rozvytku-universytetskoi",
       "published_at": "2026-12-29T16:14:39+00:00",
       "first_seen_at": "2026-12-30T15:23:10.224601+00:00"
+    },
+    "kspu:6a87c62b4262": {
+      "source": "kspu",
+      "title": "Новорічне звернення ректора ХДУ Олександра Співаковського – 2027",
+      "url": "https://kspu.edu/news/26061-novorichne-zvernennia-rektora-khdu-oleksandra-spivakovskoho-2027",
+      "published_at": "2026-12-31T14:39:40+00:00",
+      "first_seen_at": "2026-12-31T15:33:32.565761+00:00"
+    },
+    "kspu:16f3da8e7410": {
+      "source": "kspu",
+      "title": "З російського полону повернувся херсонський журналіст і випускник ХДУ Дмитро Багненко",
+      "url": "https://kspu.edu/news/26060-z-rosiiskoho-polonu-povernuvsia-khersonskyi-zhurnalist-i-vypusknyk-khdu-dmytro",
+      "published_at": "2026-12-31T14:19:20+00:00",
+      "first_seen_at": "2026-12-31T15:33:32.565761+00:00"
     }
   }
 }
